@@ -25,7 +25,7 @@
 <main>
   <div class="brand">11H</div>
   <h1>Terms of Use</h1>
-  <p class="updated">Updated November 15, 2026</p>
+  <p class="updated">Updated November 27, 2026</p>
   <h2>Who we are</h2>
 <p>11H is made by Maplewire Labs. By using 11H you agree to these terms. If you do not agree, please do not use the app.</p>
 <h2>What 11H is for</h2>
@@ -45,13 +45,25 @@
 <h2>Ending</h2>
 <p>You can stop using 11H and delete your account at any time. We may suspend accounts that break these terms.</p>
 <h2>Contact</h2>
-<p>Questions: <a href="#" data-u="support" data-d="maplewirelabs.com" data-t>support at maplewirelabs dot com</a>.</p>
+<p>Questions: <span class="mail">support at 11happ dot com</span>.</p>
   <nav>
     <a href="privacy.html">Privacy Policy</a>
-    <a href="#" data-u="support" data-d="maplewirelabs.com" data-t>support at maplewirelabs dot com</a>
+    <span class="mail">support at 11happ dot com</span>
     <div style="margin-top:12px">© 2026 Maplewire Labs</div>
   </nav>
 </main>
-<script>/* Builds the support address in the browser, so it never appears in the page source for bots to copy */document.querySelectorAll("[data-u]").forEach(function(e){var a=e.getAttribute("data-u")+"@"+e.getAttribute("data-d");if(e.hasAttribute("data-t"))e.textContent=a;if(e.tagName==="A"){var s=e.getAttribute("data-s");e.setAttribute("href","mailto:"+a+(s?"?subject="+s:""));}});</script>
+<script>
+  (function () {
+    var a = "troppus".split('').reverse().join('');
+    var b = "moc.ppah11".split('').reverse().join('');
+    var addr = a + String.fromCharCode(64) + b;
+    document.querySelectorAll('span.mail').forEach(function (el) {
+      var link = document.createElement('a');
+      link.href = 'mai' + 'lto:' + addr;
+      link.textContent = addr;
+      el.replaceWith(link);
+    });
+  })();
+</script>
 </body>
 </html>
