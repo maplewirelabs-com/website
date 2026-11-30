@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sat Pointer: Dish Aligner · Maplewire Labs</title>
+<meta name="description" content="Help and support for the Sat Pointer: Dish Aligner iPhone app.">
+<link rel="canonical" href="https://maplewirelabs.com/satpointer/">
+<link rel="icon" type="image/svg+xml" href="/logo.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#0B1120; --bg2:#111A2E; --card:#131D33; --line:#22304D;
+  --fg:#F3F6FC; --muted:#A7B3CC; --red:#E8553E; --copper:#F2A65A;
+  --display:"Sora",system-ui,-apple-system,sans-serif; --body:"Figtree",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--copper)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);font:700 18px var(--display);letter-spacing:-.01em}
+.brand svg{width:32px;height:32px}
+.top nav a{color:var(--muted);text-decoration:none;font-weight:600;margin-left:20px;font-size:16px}
+.top nav a:hover,.top nav a[aria-current]{color:var(--fg)}
+.kicker{color:var(--copper);font:600 14px var(--display);letter-spacing:.12em;text-transform:uppercase;margin:48px 0 8px}
+h1{font:800 clamp(32px,6vw,46px)/1.08 var(--display);letter-spacing:-.03em;margin:0 0 12px}
+.updated{color:var(--muted);font-size:15px;margin:0 0 8px}
+.switch{display:inline-block;margin:6px 0 8px;padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;color:var(--fg);text-decoration:none;font:600 15px var(--display)}
+.switch:hover{border-color:#34466B}
+h2{font:700 22px/1.25 var(--display);letter-spacing:-.01em;margin:36px 0 8px}
+p,li{color:#D5DCEA}
+ul{padding-left:22px}
+li{margin:6px 0}
+strong{color:var(--fg)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:24px 0}
+.box p{margin:0}
+.lang{border-top:1px solid var(--line);margin-top:64px;padding-top:8px}
+.mail{font:700 20px var(--display);color:var(--fg);text-decoration:none;border-bottom:2px solid var(--red)}
+footer{color:var(--muted);font-size:15px;padding:30px 0 44px;margin-top:56px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer .brand{font-size:15px}
+footer .brand svg{width:22px;height:22px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2A65A"/><stop offset="1" stop-color="#E8553E"/>
+    </linearGradient>
+    <symbol id="leaf" viewBox="0 0 120 120">
+      <path fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M60 8 L68 28 L80 22 L77 46 L95 34 L91 50 L108 52 L96 64 L102 70 L80 76 L82 86 L64 80 L64 104 L56 104 L56 80 L38 86 L40 76 L18 70 L24 64 L12 52 L29 50 L25 34 L43 46 L40 22 L52 28 Z"/>
+      <path fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M60 104 V40 M60 72 L80 58 L91 58 M60 72 L40 58 L29 58 M60 54 L72 44 M60 54 L48 44"/>
+      <g fill="#0B1120" stroke-width="3.5">
+        <circle cx="60" cy="40" r="5" stroke="#E8553E"/>
+        <circle cx="91" cy="58" r="4.2" stroke="#E8553E"/>
+        <circle cx="29" cy="58" r="4.2" stroke="#F2A65A"/>
+        <circle cx="72" cy="44" r="3.8" stroke="#E8553E"/>
+        <circle cx="48" cy="44" r="3.8" stroke="#F2A65A"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/" aria-label="Maplewire Labs home"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#leaf"/></svg>Maplewire Labs</a>
+    <nav><a href="/satpointer/" aria-current="page">Sat Pointer</a><a href="/satpointer/privacy/">Privacy</a><a href="/satpointer/terms/">Terms</a></nav>
+  </header>
+  <main>
+    <p class="kicker">iPhone app</p>
+    <h1>Sat Pointer: Dish Aligner</h1>
+    <p>Shows exactly where to aim a satellite dish for any geostationary satellite: communications, internet, mobile, TV or weather. Azimuth, elevation and skew on Apple satellite maps, with a live compass and tilt guide. No ads, no account and no tracking.</p>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Aim line on Apple satellite maps, from your dish toward the satellite</li>
+      <li>Azimuth (true and magnetic), elevation and LNB skew</li>
+      <li>Line of sight check for trees, roofs and buildings</li>
+      <li>Align: live compass and tilt guide with haptic taps, including offset dishes</li>
+      <li>Move: compare two satellites from the same dish and see how far to turn</li>
+      <li>Sky chart of the geostationary belt and 190+ satellites to choose from</li>
+    </ul>
+
+    <h2>Help and questions</h2>
+    <p>Write to us any time. Please include your iPhone model and the app version from <strong>More › About</strong> in the app.</p>
+    <p><a class="mail" href="#" data-u="support" data-d="maplewirelabs.com" data-s="Sat%20Pointer" data-t>support at maplewirelabs dot com</a></p>
+
+    <h2>Common questions</h2>
+    <p><strong>The compass points the wrong way.</strong> Metal throws the compass off. Step away from the dish, cars and railings, then wave the phone in a figure 8 to recalibrate. Use Align to find the direction, then fine tune on signal strength.</p>
+    <p><strong>What do the skew numbers mean?</strong> Positive skew means rotating the LNB clockwise when you stand behind the dish facing the satellite. Negative means counter-clockwise.</p>
+    <p><strong>What is the dish offset?</strong> Most small dishes are offset dishes: the face looks lower than where the dish really aims. The offset angle is in the dish manual or spec sheet. Enter it on the Align screen when you lay the phone on the dish. Use 0° for a round prime focus dish.</p>
+    <p><strong>A satellite is greyed out.</strong> It is below your horizon. It is too far around the Earth to be seen from where the dish is.</p>
+    <p><strong>My satellite is not in the list.</strong> Tap Custom in the satellite list and enter its orbital position, for example 97.0°W. You can also email us and we will add it.</p>
+
+    <p><a href="/satpointer/privacy/">Privacy Policy</a> · <a href="/satpointer/terms/">Terms of Use</a></p>
+  </main>
+  <footer>
+    <a class="brand" href="/"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#leaf"/></svg>Maplewire Labs</a>
+    <span>© 2026 Maplewire Labs · Ontario, Canada · <a href="#" data-u="support" data-d="maplewirelabs.com" data-t>support at maplewirelabs dot com</a></span>
+  </footer>
+</div>
+<script>/* Builds the support address in the browser, so it never appears in the page source for bots to copy */document.querySelectorAll("[data-u]").forEach(function(e){var a=e.getAttribute("data-u")+"@"+e.getAttribute("data-d");if(e.hasAttribute("data-t"))e.textContent=a;if(e.tagName==="A"){var s=e.getAttribute("data-s");e.setAttribute("href","mailto:"+a+(s?"?subject="+s:""));}});</script>
+</body>
+</html>
