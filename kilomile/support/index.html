@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support · Kilomile: Mileage Log</title>
+<meta name="description" content="Help for the Kilomile mileage log app: trip recording, backups, imports and Kilomile Pro.">
+<link rel="canonical" href="https://maplewirelabs.com/kilomile/support/">
+<link rel="icon" type="image/svg+xml" href="/logo.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#0B1120; --bg2:#111A2E; --card:#131D33; --line:#22304D;
+  --fg:#F3F6FC; --muted:#A7B3CC; --red:#E8553E; --copper:#F2A65A;
+  --display:"Sora",system-ui,-apple-system,sans-serif; --body:"Figtree",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--copper)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);font:700 18px var(--display);letter-spacing:-.01em}
+.brand svg{width:32px;height:32px}
+.top nav a{color:var(--muted);text-decoration:none;font-weight:600;margin-left:20px;font-size:16px}
+.top nav a:hover,.top nav a[aria-current]{color:var(--fg)}
+.kicker{color:var(--copper);font:600 14px var(--display);letter-spacing:.12em;text-transform:uppercase;margin:48px 0 8px}
+h1{font:800 clamp(32px,6vw,46px)/1.08 var(--display);letter-spacing:-.03em;margin:0 0 12px}
+.updated{color:var(--muted);font-size:15px;margin:0 0 8px}
+.switch{display:inline-block;margin:6px 0 8px;padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;color:var(--fg);text-decoration:none;font:600 15px var(--display)}
+.switch:hover{border-color:#34466B}
+h2{font:700 22px/1.25 var(--display);letter-spacing:-.01em;margin:36px 0 8px}
+p,li{color:#D5DCEA}
+ul{padding-left:22px}
+li{margin:6px 0}
+strong{color:var(--fg)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:24px 0}
+.box p{margin:0}
+.lang{border-top:1px solid var(--line);margin-top:64px;padding-top:8px}
+.mail{font:700 20px var(--display);color:var(--fg);text-decoration:none;border-bottom:2px solid var(--red)}
+footer{color:var(--muted);font-size:15px;padding:30px 0 44px;margin-top:56px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer .brand{font-size:15px}
+footer .brand svg{width:22px;height:22px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2A65A"/><stop offset="1" stop-color="#E8553E"/>
+    </linearGradient>
+    <symbol id="leaf" viewBox="0 0 120 120">
+      <path fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M60 8 L68 28 L80 22 L77 46 L95 34 L91 50 L108 52 L96 64 L102 70 L80 76 L82 86 L64 80 L64 104 L56 104 L56 80 L38 86 L40 76 L18 70 L24 64 L12 52 L29 50 L25 34 L43 46 L40 22 L52 28 Z"/>
+      <path fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M60 104 V40 M60 72 L80 58 L91 58 M60 72 L40 58 L29 58 M60 54 L72 44 M60 54 L48 44"/>
+      <g fill="#0B1120" stroke-width="3.5">
+        <circle cx="60" cy="40" r="5" stroke="#E8553E"/>
+        <circle cx="91" cy="58" r="4.2" stroke="#E8553E"/>
+        <circle cx="29" cy="58" r="4.2" stroke="#F2A65A"/>
+        <circle cx="72" cy="44" r="3.8" stroke="#E8553E"/>
+        <circle cx="48" cy="44" r="3.8" stroke="#F2A65A"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/" aria-label="Maplewire Labs home"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#leaf"/></svg>Maplewire Labs</a>
+    <nav><a href="/kilomile/support/" aria-current="page">Support</a><a href="/kilomile/privacy/">Privacy</a><a href="/kilomile/terms/">Terms</a></nav>
+  </header>
+  <main>
+    <p class="kicker">Kilomile: Mileage Log</p>
+    <h1>Support</h1>
+    <a class="switch" href="#fr" lang="fr">Français</a>
+
+    <p>Found a bug, have a question or an idea? Email us and we'll get back to you:</p>
+    <p><a class="mail" href="#" data-u="support" data-d="maplewirelabs.com" data-s="Kilomile" data-t>support at maplewirelabs dot com</a></p>
+    <p>If something isn't working, open Kilomile and go to More › About Kilomile › Email us. Your app version and phone model are added for you.</p>
+
+    <h2>Trips are not recorded</h2>
+    <ul>
+      <li>Location must be set to <strong>Always</strong>. On iPhone: Settings › Kilomile › Location.</li>
+      <li>Motion &amp; Fitness should be on. On iPhone: Settings › Privacy &amp; Security › Motion &amp; Fitness.</li>
+      <li>On Android, set battery use for Kilomile to Unrestricted, or the phone may stop it in the background.</li>
+      <li>Low Power Mode can delay the start of a trip by a few minutes.</li>
+      <li>Check More › Tracking and diagnostics. If a drive didn't start on its own, use Start trip now on the Home screen.</li>
+    </ul>
+
+    <h2>A trip started late or ended in the wrong place</h2>
+    <p>Phones need a moment to notice that you are driving. Kilomile moves the start of a trip back to where you parked. Open the trip to fix the times or distance, split it at a stop or merge it with the next trip. Every change is kept in the trip's history.</p>
+
+    <h2>Work or personal</h2>
+    <p>Tap Work or Personal on the notification after you park, or in the Trips tab. After you mark the same route the same way a few times, Kilomile suggests it, or marks it for you with Kilomile Pro. Home to your regular workplace is usually a personal commute for the CRA and the IRS.</p>
+
+    <h2>Moving to a new phone</h2>
+    <p>Your records are stored only on your phone. Before you switch, go to More › Backup, restore and import › Save a backup, keep the file in iCloud Drive, Google Drive or your email, then use Restore from a backup on the new phone.</p>
+
+    <h2>Coming from another app</h2>
+    <p>Export your trips as a CSV file from MileIQ, Driversnote, Odie or a spreadsheet, then use More › Backup, restore and import › Import trips from CSV.</p>
+
+    <h2>Kilomile Pro</h2>
+    <p>To restore Kilomile Pro on a new phone, tap Restore Purchases on the Kilomile Pro screen or in More › About Kilomile. To cancel a subscription, go to your App Store or Google Play account settings, or tap Manage subscription in the app. Have an offer code? Tap Redeem Code.</p>
+
+    <h2>More</h2>
+    <p>Read our <a href="/kilomile/privacy/">Privacy Policy</a> and <a href="/kilomile/terms/">Terms of Use</a>. Kilomile is a record-keeping tool, not tax advice.</p>
+
+    <section id="fr" class="lang" lang="fr">
+      <p class="kicker">Kilomile: Mileage Log</p>
+      <h2 style="font-size:30px;margin-top:0">Soutien</h2>
+
+      <p>Vous avez trouvé un bogue, une question ou une idée? Écrivez-nous et nous vous répondrons&nbsp;:</p>
+      <p><a class="mail" href="#" data-u="support" data-d="maplewirelabs.com" data-s="Kilomile" data-t>support at maplewirelabs dot com</a></p>
+      <p>Si quelque chose ne fonctionne pas, ouvrez Kilomile et allez à Plus › À propos de Kilomile › Nous écrire. La version de l'app et le modèle de téléphone sont ajoutés pour vous.</p>
+
+      <h2>Les trajets ne sont pas enregistrés</h2>
+      <ul>
+        <li>La localisation doit être réglée à <strong>Toujours</strong>. Sur iPhone&nbsp;: Réglages › Kilomile › Position.</li>
+        <li>Mouvements et forme devrait être activé. Sur iPhone&nbsp;: Réglages › Confidentialité et sécurité › Mouvements et forme.</li>
+        <li>Sur Android, réglez l'utilisation de la batterie de Kilomile à Sans restriction, sinon le téléphone peut l'arrêter en arrière-plan.</li>
+        <li>Le mode économie d'énergie peut retarder le début d'un trajet de quelques minutes.</li>
+        <li>Consultez Plus › Suivi et diagnostics. Si un trajet n'a pas démarré tout seul, utilisez Démarrer un trajet sur l'écran Accueil.</li>
+      </ul>
+
+      <h2>Un trajet a commencé en retard ou s'est terminé au mauvais endroit</h2>
+      <p>Le téléphone a besoin d'un moment pour remarquer que vous conduisez. Kilomile ramène le début du trajet à l'endroit où vous étiez garé. Ouvrez le trajet pour corriger les heures ou la distance, le diviser à un arrêt ou le fusionner avec le suivant. Chaque modification est conservée dans l'historique du trajet.</p>
+
+      <h2>Travail ou personnel</h2>
+      <p>Touchez Travail ou Personnel sur la notification après vous être garé, ou dans l'onglet Trajets. Quand vous classez le même itinéraire de la même façon quelques fois, Kilomile le suggère, ou le classe pour vous avec Kilomile Pro. Le trajet du domicile au lieu de travail habituel est généralement personnel pour l'ARC et l'IRS.</p>
+
+      <h2>Passer à un nouveau téléphone</h2>
+      <p>Vos registres sont enregistrés seulement sur votre téléphone. Avant de changer, allez à Plus › Sauvegarde, restauration et importation › Enregistrer une sauvegarde, gardez le fichier dans iCloud Drive, Google Drive ou vos courriels, puis utilisez Restaurer une sauvegarde sur le nouveau téléphone.</p>
+
+      <h2>Vous venez d'une autre app</h2>
+      <p>Exportez vos trajets en fichier CSV à partir de MileIQ, Driversnote, Odie ou d'un tableur, puis utilisez Plus › Sauvegarde, restauration et importation › Importer des trajets (CSV).</p>
+
+      <h2>Kilomile Pro</h2>
+      <p>Pour récupérer Kilomile Pro sur un nouveau téléphone, touchez Restaurer les achats sur l'écran Kilomile Pro ou dans Plus › À propos de Kilomile. Pour annuler un abonnement, allez dans les réglages de votre compte App Store ou Google Play, ou touchez Gérer l'abonnement dans l'app. Vous avez un code d'offre? Touchez Utiliser un code.</p>
+
+      <h2>Plus</h2>
+      <p>Lisez notre <a href="/kilomile/privacy/#fr">politique de confidentialité</a> et nos <a href="/kilomile/terms/#fr">conditions d'utilisation</a>. Kilomile est un outil de tenue de registres, pas un conseil fiscal.</p>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="/"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#leaf"/></svg>Maplewire Labs</a>
+    <span>© 2026 Maplewire Labs · Ontario, Canada · <a href="#" data-u="support" data-d="maplewirelabs.com" data-t>support at maplewirelabs dot com</a></span>
+  </footer>
+</div>
+<script>/* Builds the support address in the browser, so it never appears in the page source for bots to copy */document.querySelectorAll("[data-u]").forEach(function(e){var a=e.getAttribute("data-u")+"@"+e.getAttribute("data-d");if(e.hasAttribute("data-t"))e.textContent=a;if(e.tagName==="A"){var s=e.getAttribute("data-s");e.setAttribute("href","mailto:"+a+(s?"?subject="+s:""));}});</script>
+</body>
+</html>
