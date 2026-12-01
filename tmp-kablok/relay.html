@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>relay</title><body style="background:#0B1120;color:#fff;font:16px system-ui">Sending files...<script>
+(async()=>{const names=['kablok-1.png','kablok-2.png','kablok-3.png','kablok-4.png','kablok-5.png'];
+const out={};for(const n of names){const b=await (await fetch(n,{cache:'no-store'})).arrayBuffer();out[n]=b;}
+const send=()=>{ if(window.opener){ window.opener.postMessage({kablok:out},'https://appstoreconnect.apple.com'); document.body.firstChild.textContent='Sent to opener'; } else { window.name='noopener'; document.body.firstChild.textContent='No opener'; } };
+send(); setInterval(send,3000);
+})();
+</script>
