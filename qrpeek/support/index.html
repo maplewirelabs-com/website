@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support · QR Peek: Safe QR Scanner</title>
+<meta name="description" content="Help for the QR Peek QR code scanner: what the safety colours mean, scanning, Wi-Fi, batch scanning, making codes and QR Peek Pro.">
+<link rel="canonical" href="https://maplewirelabs.com/qrpeek/support/">
+<link rel="icon" type="image/svg+xml" href="/logo.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#0B1120; --bg2:#111A2E; --card:#131D33; --line:#22304D;
+  --fg:#F3F6FC; --muted:#A7B3CC; --red:#E8553E; --copper:#F2A65A;
+  --display:"Sora",system-ui,-apple-system,sans-serif; --body:"Figtree",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--copper)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);font:700 18px var(--display);letter-spacing:-.01em}
+.brand svg{width:32px;height:32px}
+.top nav a{color:var(--muted);text-decoration:none;font-weight:600;margin-left:20px;font-size:16px}
+.top nav a:hover,.top nav a[aria-current]{color:var(--fg)}
+.kicker{color:var(--copper);font:600 14px var(--display);letter-spacing:.12em;text-transform:uppercase;margin:48px 0 8px}
+h1{font:800 clamp(32px,6vw,46px)/1.08 var(--display);letter-spacing:-.03em;margin:0 0 12px}
+.updated{color:var(--muted);font-size:15px;margin:0 0 8px}
+.switch{display:inline-block;margin:6px 0 8px;padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;color:var(--fg);text-decoration:none;font:600 15px var(--display)}
+.switch:hover{border-color:#34466B}
+h2{font:700 22px/1.25 var(--display);letter-spacing:-.01em;margin:36px 0 8px}
+p,li{color:#D5DCEA}
+ul{padding-left:22px}
+li{margin:6px 0}
+strong{color:var(--fg)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:24px 0}
+.box p{margin:0}
+.lang{border-top:1px solid var(--line);margin-top:64px;padding-top:8px}
+.mail{font:700 20px var(--display);color:var(--fg);text-decoration:none;border-bottom:2px solid var(--red)}
+footer{color:var(--muted);font-size:15px;padding:30px 0 44px;margin-top:56px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer .brand{font-size:15px}
+footer .brand svg{width:22px;height:22px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2A65A"/><stop offset="1" stop-color="#E8553E"/>
+    </linearGradient>
+    <symbol id="leaf" viewBox="0 0 120 120">
+      <path fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M60 8 L68 28 L80 22 L77 46 L95 34 L91 50 L108 52 L96 64 L102 70 L80 76 L82 86 L64 80 L64 104 L56 104 L56 80 L38 86 L40 76 L18 70 L24 64 L12 52 L29 50 L25 34 L43 46 L40 22 L52 28 Z"/>
+      <path fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M60 104 V40 M60 72 L80 58 L91 58 M60 72 L40 58 L29 58 M60 54 L72 44 M60 54 L48 44"/>
+      <g fill="#0B1120" stroke-width="3.5">
+        <circle cx="60" cy="40" r="5" stroke="#E8553E"/>
+        <circle cx="91" cy="58" r="4.2" stroke="#E8553E"/>
+        <circle cx="29" cy="58" r="4.2" stroke="#F2A65A"/>
+        <circle cx="72" cy="44" r="3.8" stroke="#E8553E"/>
+        <circle cx="48" cy="44" r="3.8" stroke="#F2A65A"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/" aria-label="Maplewire Labs home"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#leaf"/></svg>Maplewire Labs</a>
+    <nav><a href="/qrpeek/support/" aria-current="page">Support</a><a href="/qrpeek/privacy/">Privacy</a><a href="/qrpeek/terms/">Terms</a></nav>
+  </header>
+  <main>
+    <p class="kicker">QR Peek: Safe QR Scanner</p>
+    <h1>Support</h1>
+    <a class="switch" href="#fr" lang="fr">Français</a>
+
+    <p>Found a bug, have a question or an idea? Email us and we'll get back to you:</p>
+    <p><a class="mail" href="#" data-u="support" data-d="maplewirelabs.com" data-s="QR Peek" data-t>support at maplewirelabs dot com</a></p>
+    <p>If something isn't working, open QR Peek and go to Settings › About › Email us. Your app version and phone model are added for you.</p>
+
+    <h2>What the colours mean</h2>
+    <ul>
+      <li><strong>No problems found (green):</strong> QR Peek checked the link and found no warning signs.</li>
+      <li><strong>Be careful (amber):</strong> something about the link is unusual, for example a short link that hides where it goes, or a website that isn't secure. Each reason is explained on the screen.</li>
+      <li><strong>Danger (red):</strong> strong signs of a scam, for example a website pretending to be your bank, or a link reported to Google as dangerous. Opening it takes two taps on purpose.</li>
+    </ul>
+    <p>No checker can catch every scam. If a code asks you to sign in, pay or enter card details, type the company's website yourself or use its own app instead.</p>
+
+    <h2>A real website was flagged</h2>
+    <p>If you know a website is fine, tap <strong>I trust</strong> on the Peek screen. QR Peek won't warn you about it again. You can remove trusted sites in Settings › Trusted sites. Please also email us the link so we can improve the checks.</p>
+
+    <h2>The online safety check</h2>
+    <p>With Settings › Online safety check on, QR Peek asks our server to follow the link to its real destination, read what the page says it is and check it against Google's lists of dangerous websites. Only the link is sent and nothing is stored. Turn it off and links are checked on your phone only.</p>
+
+    <h2>The camera won't scan</h2>
+    <ul>
+      <li>Camera access must be on: Settings › QR Peek › Camera.</li>
+      <li>Hold the phone 10 to 30 cm (4 to 12 in) from the code. For codes far away, tap Zoom.</li>
+      <li>In the dark, tap Light.</li>
+      <li>For a code in a screenshot or photo, tap Photo and choose the picture.</li>
+    </ul>
+
+    <h2>Joining Wi-Fi</h2>
+    <p>Tap <strong>Join this network</strong> and allow it when your iPhone asks. If joining doesn't work, tap Copy password and join in Settings › Wi-Fi.</p>
+
+    <h2>Batch scanning (Pro)</h2>
+    <p>On the Scan screen, tap <strong>Batch</strong> and scan codes one after another. Tap Done to see the list, then Share as CSV file to send it to Excel, Numbers or Google Sheets.</p>
+
+    <h2>Making codes</h2>
+    <p>Codes made in QR Peek are static: they work forever and never stop working, with no account. With QR Peek Pro you can add colours, dot shapes, frames and your logo. Print codes with a logo at least 3 cm (1.2 in) wide. Always test a code before printing many copies.</p>
+
+    <h2>History</h2>
+    <p>Your scan history is stored only on your phone. You can search it, add favourites and notes, lock it with Face ID and clear it in Settings. Deleting the app deletes your history.</p>
+
+    <h2>QR Peek Pro</h2>
+    <p>QR Peek Pro is a one-time purchase, not a subscription. To restore it on a new phone, tap Restore Purchases on the QR Peek Pro screen or in Settings › About. Have an offer code? Tap Redeem Code.</p>
+
+    <h2>More</h2>
+    <p>Read our <a href="/qrpeek/privacy/">Privacy Policy</a> and <a href="/qrpeek/terms/">Terms of Use</a>.</p>
+
+    <section id="fr" class="lang" lang="fr">
+      <p class="kicker">QR Peek: Safe QR Scanner</p>
+      <h2 style="font-size:30px;margin-top:0">Soutien</h2>
+
+      <p>Vous avez trouvé un bogue, une question ou une idée? Écrivez-nous et nous vous répondrons&nbsp;:</p>
+      <p><a class="mail" href="#" data-u="support" data-d="maplewirelabs.com" data-s="QR Peek" data-t>support at maplewirelabs dot com</a></p>
+      <p>Si quelque chose ne fonctionne pas, ouvrez QR Peek et allez à Settings › About › Email us. La version de l'app et le modèle de téléphone sont ajoutés pour vous. (L'app est en anglais pour l'instant.)</p>
+
+      <h2>Ce que veulent dire les couleurs</h2>
+      <ul>
+        <li><strong>No problems found (vert)&nbsp;:</strong> QR Peek a vérifié le lien et n'a trouvé aucun signe d'alerte.</li>
+        <li><strong>Be careful (jaune)&nbsp;:</strong> le lien a quelque chose d'inhabituel, par exemple un lien raccourci qui cache sa destination ou un site qui n'est pas sécurisé. Chaque raison est expliquée à l'écran.</li>
+        <li><strong>Danger (rouge)&nbsp;:</strong> des signes sérieux de fraude, par exemple un site qui se fait passer pour votre banque ou un lien signalé à Google comme dangereux. L'ouvrir demande deux touchers, exprès.</li>
+      </ul>
+      <p>Aucun outil ne peut détecter toutes les fraudes. Si un code vous demande de vous connecter, de payer ou d'entrer une carte, tapez vous-même l'adresse du site de l'entreprise ou utilisez son app.</p>
+
+      <h2>Un vrai site a reçu un avertissement</h2>
+      <p>Si vous savez qu'un site est fiable, touchez <strong>I trust</strong> sur l'écran Peek. QR Peek ne vous avertira plus à son sujet. Vous pouvez retirer les sites de confiance dans Settings › Trusted sites. Envoyez-nous aussi le lien par courriel pour que nous puissions améliorer les vérifications.</p>
+
+      <h2>La vérification en ligne</h2>
+      <p>Quand Settings › Online safety check est activé, QR Peek demande à notre serveur de suivre le lien jusqu'à sa vraie destination, de lire ce que la page dit être et de la comparer aux listes de sites dangereux de Google. Seul le lien est envoyé et rien n'est conservé. Désactivez-la et les liens sont vérifiés seulement sur votre téléphone.</p>
+
+      <h2>L'appareil photo ne lit pas le code</h2>
+      <ul>
+        <li>L'accès à l'appareil photo doit être activé&nbsp;: Réglages › QR Peek › Appareil photo.</li>
+        <li>Tenez le téléphone à 10 à 30&nbsp;cm du code. Pour un code éloigné, touchez Zoom.</li>
+        <li>Dans le noir, touchez Light.</li>
+        <li>Pour un code dans une capture d'écran ou une photo, touchez Photo et choisissez l'image.</li>
+      </ul>
+
+      <h2>Se connecter au Wi-Fi</h2>
+      <p>Touchez <strong>Join this network</strong> et acceptez quand l'iPhone le demande. Si la connexion ne fonctionne pas, touchez Copy password et connectez-vous dans Réglages › Wi-Fi.</p>
+
+      <h2>Lecture en lot (Pro)</h2>
+      <p>Sur l'écran Scan, touchez <strong>Batch</strong> et lisez les codes l'un après l'autre. Touchez Done pour voir la liste, puis Share as CSV file pour l'envoyer à Excel, Numbers ou Google Sheets.</p>
+
+      <h2>Créer des codes</h2>
+      <p>Les codes créés dans QR Peek sont statiques&nbsp;: ils fonctionnent pour toujours, sans compte. Avec QR Peek Pro, vous pouvez ajouter des couleurs, des formes de points, des cadres et votre logo. Imprimez les codes avec logo d'au moins 3&nbsp;cm de large. Testez toujours un code avant d'en imprimer beaucoup.</p>
+
+      <h2>Historique</h2>
+      <p>Votre historique est conservé seulement sur votre téléphone. Vous pouvez le chercher, ajouter des favoris et des notes, le verrouiller avec Face ID et l'effacer dans les réglages. Supprimer l'app supprime l'historique.</p>
+
+      <h2>QR Peek Pro</h2>
+      <p>QR Peek Pro est un achat unique, pas un abonnement. Pour le restaurer sur un nouveau téléphone, touchez Restore Purchases sur l'écran QR Peek Pro ou dans Settings › About. Vous avez un code promotionnel? Touchez Redeem Code.</p>
+
+      <h2>Plus</h2>
+      <p>Lisez notre <a href="/qrpeek/privacy/#fr">politique de confidentialité</a> et nos <a href="/qrpeek/terms/#fr">conditions d'utilisation</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="/"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#leaf"/></svg>Maplewire Labs</a>
+    <span>© 2026 Maplewire Labs · Ontario, Canada · <a href="#" data-u="support" data-d="maplewirelabs.com" data-t>support at maplewirelabs dot com</a></span>
+  </footer>
+</div>
+<script>/* Builds the support address in the browser, so it never appears in the page source for bots to copy */document.querySelectorAll("[data-u]").forEach(function(e){var a=e.getAttribute("data-u")+"@"+e.getAttribute("data-d");if(e.hasAttribute("data-t"))e.textContent=a;if(e.tagName==="A"){var s=e.getAttribute("data-s");e.setAttribute("href","mailto:"+a+(s?"?subject="+s:""));}});</script>
+</body>
+</html>
