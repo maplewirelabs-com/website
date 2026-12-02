@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support · Remberly</title>
+<meta name="description" content="Help for Remberly flashcards: getting started, the 4 buttons, Anki import, AI cards, iCloud sync, backups and Remberly Pro.">
+<link rel="canonical" href="https://maplewirelabs.com/remberly/support/">
+<link rel="icon" type="image/svg+xml" href="/logo.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#0B1120; --bg2:#111A2E; --card:#131D33; --line:#22304D;
+  --fg:#F3F6FC; --muted:#A7B3CC; --red:#E8553E; --copper:#F2A65A;
+  --display:"Sora",system-ui,-apple-system,sans-serif; --body:"Figtree",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--copper)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);font:700 18px var(--display);letter-spacing:-.01em}
+.brand svg{width:32px;height:32px}
+.top nav a{color:var(--muted);text-decoration:none;font-weight:600;margin-left:20px;font-size:16px}
+.top nav a:hover,.top nav a[aria-current]{color:var(--fg)}
+.kicker{color:var(--copper);font:600 14px var(--display);letter-spacing:.12em;text-transform:uppercase;margin:48px 0 8px}
+h1{font:800 clamp(32px,6vw,46px)/1.08 var(--display);letter-spacing:-.03em;margin:0 0 12px}
+.updated{color:var(--muted);font-size:15px;margin:0 0 8px}
+.switch{display:inline-block;margin:6px 0 8px;padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;color:var(--fg);text-decoration:none;font:600 15px var(--display)}
+.switch:hover{border-color:#34466B}
+h2{font:700 22px/1.25 var(--display);letter-spacing:-.01em;margin:36px 0 8px}
+p,li{color:#D5DCEA}
+ul{padding-left:22px}
+li{margin:6px 0}
+strong{color:var(--fg)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:24px 0}
+.box p{margin:0}
+.lang{border-top:1px solid var(--line);margin-top:64px;padding-top:8px}
+.mail{font:700 20px var(--display);color:var(--fg);text-decoration:none;border-bottom:2px solid var(--red)}
+footer{color:var(--muted);font-size:15px;padding:30px 0 44px;margin-top:56px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer .brand{font-size:15px}
+footer .brand svg{width:22px;height:22px}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2A65A"/><stop offset="1" stop-color="#E8553E"/>
+    </linearGradient>
+    <symbol id="leaf" viewBox="0 0 120 120">
+      <path fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M60 8 L68 28 L80 22 L77 46 L95 34 L91 50 L108 52 L96 64 L102 70 L80 76 L82 86 L64 80 L64 104 L56 104 L56 80 L38 86 L40 76 L18 70 L24 64 L12 52 L29 50 L25 34 L43 46 L40 22 L52 28 Z"/>
+      <path fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M60 104 V40 M60 72 L80 58 L91 58 M60 72 L40 58 L29 58 M60 54 L72 44 M60 54 L48 44"/>
+      <g fill="#0B1120" stroke-width="3.5">
+        <circle cx="60" cy="40" r="5" stroke="#E8553E"/>
+        <circle cx="91" cy="58" r="4.2" stroke="#E8553E"/>
+        <circle cx="29" cy="58" r="4.2" stroke="#F2A65A"/>
+        <circle cx="72" cy="44" r="3.8" stroke="#E8553E"/>
+        <circle cx="48" cy="44" r="3.8" stroke="#F2A65A"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/" aria-label="Maplewire Labs home"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#leaf"/></svg>Maplewire Labs</a>
+    <nav><a href="/remberly/support/" aria-current="page">Support</a><a href="/remberly/privacy/">Privacy</a><a href="/remberly/terms/">Terms</a></nav>
+  </header>
+  <main>
+    <p class="kicker">Remberly</p>
+    <h1>Support</h1>
+    <a class="switch" href="#fr" lang="fr">Français</a>
+
+    <p>Found a bug, have a question or an idea? Email us:</p>
+    <p><a class="mail" href="#" data-u="support" data-d="maplewirelabs.com" data-s="Remberly" data-t>support at maplewirelabs dot com</a></p>
+    <p>In the app, More › Help has short answers to everything.</p>
+
+    <h2>Getting started</h2>
+    <ul>
+      <li>Get cards: + New deck, Make cards with AI or Import Anki deck.</li>
+      <li>Tap <strong>Study now</strong>.</li>
+      <li>Come back every day, even for 5 minutes.</li>
+    </ul>
+
+    <h2>The 4 buttons</h2>
+    <ul>
+      <li><strong>Forgot:</strong> comes back in a minute.</li>
+      <li><strong>Hard:</strong> you got it, barely.</li>
+      <li><strong>Got it:</strong> use this most.</li>
+      <li><strong>Easy:</strong> you knew it instantly.</li>
+    </ul>
+    <p>On your own cards you can also swipe: right for Got it, left for Forgot.</p>
+
+    <h2>Importing Anki decks</h2>
+    <ul>
+      <li>More › Import Anki deck › choose the .apkg or .colpkg file.</li>
+      <li>Or open the file from Files, Mail or Safari and choose Remberly.</li>
+      <li>Won't import? In Anki, export again with "Support older Anki versions" on.</li>
+    </ul>
+
+    <h2>AI cards</h2>
+    <ul>
+      <li>More › Make cards with AI.</li>
+      <li>Pick a topic, text, photo or PDF.</li>
+      <li>Check the cards, then tap Add.</li>
+      <li>AI can make mistakes. Read the cards before studying.</li>
+    </ul>
+
+    <h2>iCloud sync</h2>
+    <ul>
+      <li>Settings › Sync with iCloud, on each device.</li>
+      <li>All devices need the same Apple ID with iCloud Drive on.</li>
+    </ul>
+
+    <h2>Deleted something by mistake</h2>
+    <ul>
+      <li>Settings › Backups › Restore › pick a date.</li>
+      <li>Your current cards are saved first, so you can undo.</li>
+    </ul>
+
+    <h2>Remberly Pro</h2>
+    <ul>
+      <li>Restore on a new phone: More › Remberly Pro › Restore.</li>
+      <li>Have an offer code? More › About Remberly › Redeem Code.</li>
+      <li>Cancel: iPhone Settings › your name › Subscriptions › Remberly.</li>
+    </ul>
+
+    <h2>More</h2>
+    <p>Read our <a href="/remberly/privacy/">Privacy Policy</a> and <a href="/remberly/terms/">Terms of Use</a>.</p>
+
+    <section id="fr" class="lang" lang="fr">
+      <p class="kicker">Remberly</p>
+      <h2 style="font-size:30px;margin-top:0">Soutien</h2>
+
+      <p>Un bogue, une question ou une idée? Écrivez-nous&nbsp;:</p>
+      <p><a class="mail" href="#" data-u="support" data-d="maplewirelabs.com" data-s="Remberly" data-t>support at maplewirelabs dot com</a></p>
+      <p>Dans l'app, More › Help répond à tout en quelques mots. (L'app est en anglais pour l'instant.)</p>
+
+      <h2>Pour commencer</h2>
+      <ul>
+        <li>Ajoutez des cartes&nbsp;: + New deck, Make cards with AI ou Import Anki deck.</li>
+        <li>Touchez <strong>Study now</strong>.</li>
+        <li>Revenez chaque jour, même 5 minutes.</li>
+      </ul>
+
+      <h2>Les 4 boutons</h2>
+      <ul>
+        <li><strong>Forgot&nbsp;:</strong> revient dans une minute.</li>
+        <li><strong>Hard&nbsp;:</strong> trouvé, mais difficilement.</li>
+        <li><strong>Got it&nbsp;:</strong> le plus utilisé.</li>
+        <li><strong>Easy&nbsp;:</strong> su tout de suite.</li>
+      </ul>
+      <p>Sur vos propres cartes, vous pouvez aussi glisser&nbsp;: à droite pour Got it, à gauche pour Forgot.</p>
+
+      <h2>Importer des paquets Anki</h2>
+      <ul>
+        <li>More › Import Anki deck › choisissez le fichier .apkg ou .colpkg.</li>
+        <li>Ou ouvrez le fichier depuis Fichiers, Mail ou Safari et choisissez Remberly.</li>
+        <li>L'importation échoue? Dans Anki, exportez de nouveau avec «&nbsp;Support older Anki versions&nbsp;» activé.</li>
+      </ul>
+
+      <h2>Cartes IA</h2>
+      <ul>
+        <li>More › Make cards with AI.</li>
+        <li>Choisissez un sujet, un texte, une photo ou un PDF.</li>
+        <li>Vérifiez les cartes, puis touchez Add.</li>
+        <li>L'IA peut se tromper. Lisez les cartes avant d'étudier.</li>
+      </ul>
+
+      <h2>Synchronisation iCloud</h2>
+      <ul>
+        <li>Settings › Sync with iCloud, sur chaque appareil.</li>
+        <li>Tous les appareils doivent utiliser le même identifiant Apple avec iCloud Drive activé.</li>
+      </ul>
+
+      <h2>Supprimé par erreur</h2>
+      <ul>
+        <li>Settings › Backups › Restore › choisissez une date.</li>
+        <li>Vos cartes actuelles sont sauvegardées d'abord, pour pouvoir annuler.</li>
+      </ul>
+
+      <h2>Remberly Pro</h2>
+      <ul>
+        <li>Restaurer sur un nouveau téléphone&nbsp;: More › Remberly Pro › Restore.</li>
+        <li>Un code promotionnel? More › About Remberly › Redeem Code.</li>
+        <li>Annuler&nbsp;: Réglages de l'iPhone › votre nom › Abonnements › Remberly.</li>
+      </ul>
+
+      <h2>Plus</h2>
+      <p>Lisez notre <a href="/remberly/privacy/">politique de confidentialité</a> et nos <a href="/remberly/terms/">conditions d'utilisation</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="/"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#leaf"/></svg>Maplewire Labs</a>
+    <span>© 2026 Maplewire Labs · Ontario, Canada · <a href="#" data-u="support" data-d="maplewirelabs.com" data-t>support at maplewirelabs dot com</a></span>
+  </footer>
+</div>
+<script>/* Builds the support address in the browser, so it never appears in the page source for bots to copy */document.querySelectorAll("[data-u]").forEach(function(e){var a=e.getAttribute("data-u")+"@"+e.getAttribute("data-d");if(e.hasAttribute("data-t"))e.textContent=a;if(e.tagName==="A"){var s=e.getAttribute("data-s");e.setAttribute("href","mailto:"+a+(s?"?subject="+s:""));}});</script>
+</body>
+</html>
