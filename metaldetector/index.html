@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Metal Detector: Support</title>
+<meta name="description" content="Metal Detector support, questions and contact">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Figtree:wght@400;600&display=swap">
+<style>
+/* Layout: one readable column, black header band with the magnet yellow, sticky section switcher */
+:root{
+  --bg:#F4F7F5; --surface:#FFFFFF; --fg:#0C1A12; --muted:#3F5247; --line:#D7E3DB;
+  --accent:#B23A1E; --accent-soft:#FBE9E3; --band:#0A0D0B; --band-fg:#FFFFFF; --band-accent:#FFD63D; --band-muted:#C9CED8;
+  --display:"Sora",system-ui,-apple-system,sans-serif; --body:"Figtree",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#070A08; --surface:#111813; --fg:#ECF3EE; --muted:#A8B8AE; --line:#223027;
+  --accent:#FFB13D; --accent-soft:#2E1E0C; --band:#000000; --band-fg:#FFFFFF; --band-accent:#FFD63D; --band-muted:#C9CED8; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#070A08; --surface:#111813; --fg:#ECF3EE; --muted:#A8B8AE; --line:#223027;
+  --accent:#FFB13D; --accent-soft:#2E1E0C; --band:#000000; --band-fg:#FFFFFF; --band-accent:#FFD63D; --band-muted:#C9CED8; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:17px/1.65 var(--body)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{background:var(--band);color:var(--band-fg)}
+header .wrap{padding-block:36px 30px;display:flex;gap:16px;align-items:center}
+header img{flex:none;width:64px;height:64px;border-radius:15px}
+h1{font:800 clamp(26px,6vw,34px)/1.15 var(--display);letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1 span{color:var(--band-accent)}
+.sub{margin:4px 0 0;color:var(--band-muted);font-size:15px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-block:10px}
+nav a{font:600 15px var(--display);color:var(--muted);text-decoration:none;padding:8px 14px;border-radius:999px}
+nav a:hover,nav a:focus-visible{background:var(--accent-soft);color:var(--accent);outline:none}
+main .wrap{padding-block:28px 64px;display:grid;gap:40px}
+section{display:grid;gap:14px;scroll-margin-top:70px;min-width:0}
+h2{font:800 24px/1.25 var(--display);margin:0;letter-spacing:-.01em}
+h3{font:600 17px/1.35 var(--display);margin:10px 0 0}
+p,ul{margin:0;max-width:65ch}
+ul{padding-left:1.2em;display:grid;gap:6px}
+.upd{font-size:14px;color:var(--muted);margin-top:-6px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:grid;gap:8px}
+.box strong{font-family:var(--display);font-weight:600}
+.mail{font-family:var(--display);font-weight:600;user-select:all;word-break:break-all}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{padding-block:20px 36px}
+</style>
+<style>nav a[aria-current="page"]{background:var(--accent-soft);color:var(--accent)} .home{font-size:14px}</style>
+<style>.lang{margin-left:auto} hr{border:0;border-top:1px solid var(--line);margin:8px 0} .fr-intro{font-size:15px;color:var(--muted)}</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="data:image/png;base64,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" alt="" width="64" height="64">
+    <div>
+      <h1>Metal Detector<span>.</span></h1>
+      <p class="sub">Honest metal detector, stud finder and magnet meter, for iPhone</p>
+    </div>
+  </div>
+</header>
+<nav aria-label="Sections"><div class="wrap"><a href="/metaldetector/" aria-current="page">Support</a><a href="/metaldetector/privacy/">Privacy Policy</a><a href="/metaldetector/terms/">Terms of Use</a><a class="lang" href="#fr" lang="fr">Français</a></div></nav>
+<main><div class="wrap">
+<section id="support">
+  <h2>Metal Detector: Stud Finder</h2>
+  <p>Find iron, steel and magnets with your iPhone. It beeps faster and higher as metal gets closer. No ads and no subscription. The detector is free and Pro is a one-time purchase.</p>
+  <div class="box">
+    <strong>Contact support</strong>
+    <p>Email <span class="mail">support@maplewirelabs.com</span>. We usually answer within a few days.</p>
+  </div>
+  <h3>Free</h3>
+  <ul>
+    <li>Metal detector with a big gauge, sound and vibration</li>
+    <li>Zero button, peak and a live graph</li>
+    <li>Low, Normal, High or your own custom sensitivity</li>
+  </ul>
+  <h3>Pro (one-time purchase)</h3>
+  <ul>
+    <li>Stud Finder: find the screws and nails in wall studs</li>
+    <li>Magnet Meter: field strength in µT, mG or gauss, with X, Y, Z and peak</li>
+    <li>Magnet test: check if jewelry, coins or parts are magnetic</li>
+  </ul>
+  <h3>Questions</h3>
+  <p><strong>Can it find gold or silver?</strong> No. A phone finds metal with its magnetometer (compass sensor), which only reacts to iron, steel, nickel and magnets. Gold, silver, copper, brass and aluminum don't change the magnetic field. This is true of every phone metal detector app.</p>
+  <p><strong>How deep can it find metal?</strong> A few centimetres. Bigger iron objects show from farther away than small ones.</p>
+  <p><strong>It keeps beeping with nothing around. What do I do?</strong> Move away from metal and tap Zero. Take off any MagSafe wallet or magnetic case, because its magnets swamp the sensor.</p>
+  <p><strong>It says the compass is warming up.</strong> Move your iPhone in a slow figure 8 for a few seconds.</p>
+  <p><strong>Where is the sensor in my iPhone?</strong> Slide a small magnet around the phone. Where the signal jumps most is where the sensor is. Hold that part over what you are searching.</p>
+  <p><strong>Can it find electrical wires?</strong> Not reliably. Always turn off the power before drilling near outlets or switches.</p>
+  <p><strong>How do I get Pro back on a new iPhone?</strong> In the app, open Settings, then About, and tap Restore purchase, signed in with the same Apple ID.</p>
+  <p><strong>Can I use it in French?</strong> Yes. In Settings, choose Language: Automatic, English or Français.</p>
+  <p>See also the <a href="/metaldetector/privacy/">Privacy Policy</a> and the <a href="/metaldetector/terms/">Terms of Use</a>.</p>
+</section>
+<hr>
+<section id="fr" lang="fr">
+  <h2>Metal Detector : détecteur de montants</h2>
+  <p>Trouvez le fer, l’acier et les aimants avec votre iPhone. Les bips deviennent plus rapides et plus aigus près du métal. Pas de pub, pas d’abonnement. Le détecteur est gratuit et Pro est un achat unique.</p>
+  <div class="box">
+    <strong>Nous joindre</strong>
+    <p>Écrivez à <span class="mail">support@maplewirelabs.com</span>. Nous répondons habituellement en quelques jours.</p>
+  </div>
+  <h3>Gratuit</h3>
+  <ul>
+    <li>Détecteur de métal avec grande jauge, son et vibration</li>
+    <li>Bouton Zéro, pic et graphique en direct</li>
+    <li>Sensibilité basse, normale, haute ou personnalisée</li>
+  </ul>
+  <h3>Pro (achat unique)</h3>
+  <ul>
+    <li>Détecteur de montants : trouvez les vis et les clous dans les montants du mur</li>
+    <li>Magnétomètre : champ en µT, mG ou gauss, avec X, Y, Z et le pic</li>
+    <li>Test de l’aimant : vérifiez si des bijoux, des pièces ou des objets sont magnétiques</li>
+  </ul>
+  <h3>Questions</h3>
+  <p><strong>Trouve-t-il l’or ou l’argent?</strong> Non. Un téléphone trouve le métal avec son magnétomètre (capteur de boussole), qui réagit seulement au fer, à l’acier, au nickel et aux aimants. L’or, l’argent, le cuivre, le laiton et l’aluminium ne changent pas le champ magnétique. C’est vrai pour toutes les applis de détecteur de métal sur téléphone.</p>
+  <p><strong>À quelle profondeur trouve-t-il le métal?</strong> Quelques centimètres. Les gros objets en fer se voient de plus loin que les petits.</p>
+  <p><strong>Il sonne sans arrêt sans rien autour. Que faire?</strong> Éloignez-vous du métal et touchez Zéro. Retirez tout portefeuille MagSafe ou étui aimanté, car ses aimants faussent le capteur.</p>
+  <p><strong>Il indique que la boussole se prépare.</strong> Bougez votre iPhone en forme de 8, lentement, quelques secondes.</p>
+  <p><strong>Où est le capteur de mon iPhone?</strong> Glissez un petit aimant autour du téléphone. Là où le signal saute le plus, c’est le capteur. Passez cette partie sur ce que vous cherchez.</p>
+  <p><strong>Trouve-t-il les fils électriques?</strong> Pas de façon fiable. Coupez toujours le courant avant de percer près des prises ou des interrupteurs.</p>
+  <p><strong>Comment récupérer Pro sur un nouvel iPhone?</strong> Dans l’application, ouvrez Réglages, puis À propos, et touchez Restaurer l’achat, avec le même identifiant Apple.</p>
+  <p><strong>Puis-je l’utiliser en français?</strong> Oui. Dans Réglages, choisissez Langue : Automatique, English ou Français.</p>
+  <p>Voir aussi la <a href="/metaldetector/privacy/#fr">Politique de confidentialité</a> et les <a href="/metaldetector/terms/#fr">Conditions d’utilisation</a>.</p>
+</section>
+</div></main>
+<footer><div class="wrap">Metal Detector · support@maplewirelabs.com · <a class="home" href="/">Maplewire Labs</a></div></footer>
+</body>
+</html>
