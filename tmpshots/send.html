@@ -1,0 +1,4 @@
+<!doctype html><meta name="robots" content="noindex"><script>
+const names=['01_metal','02_studs','03_magnet','04_magtest','05_pro','iap_pro'];
+(async()=>{for(const n of names){try{const b=await (await fetch(n+'.png',{cache:'no-store'})).blob();parent.postMessage({name:n,blob:b},'https://appstoreconnect.apple.com')}catch(e){parent.postMessage({name:n,err:String(e)},'https://appstoreconnect.apple.com')}}})();
+</script>
