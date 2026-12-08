@@ -1,0 +1,131 @@
+// Plant Light AI: identifies a plant from a photo and says what light it needs.
+// The app sends a small JPEG. This server passes it to Claude and returns short JSON.
+// Nothing is stored except daily counters (no photos, no personal data).
+//
+// Secret (set once): npx wrangler secret put ANTHROPIC_API_KEY
+
+const LEVELS = '0 = too dark (under 250 lux), 1 = low light (250 to 1,000 lux), 2 = medium light (1,000 to 5,000 lux), 3 = bright indirect light (5,000 to 20,000 lux), 4 = direct sun (over 20,000 lux)';
+
+const TOOL = {
+  name: 'report_plant',
+  description: 'Report the plant in the photo and the light it needs.',
+  input_schema: {
+    type: 'object',
+    properties: {
+      notPlant: { type: 'boolean', description: 'true if the photo shows no plant, or the plant cannot be seen well enough to identify' },
+      name: { type: 'string', description: 'Common name, short, in the requested language' },
+      sci: { type: 'string', description: 'Scientific name' },
+      confidence: { type: 'string', enum: ['high', 'medium', 'low'] },
+      catalogId: { type: ['string', 'null'], description: 'The matching id from the catalog list, or null if none matches' },
+      min: { type: 'integer', minimum: 0, maximum: 4, description: 'Least light level it lives with' },
+      from: { type: 'integer', minimum: 0, maximum: 4, description: 'Start of the ideal light range' },
+      to: { type: 'integer', minimum: 0, maximum: 4, description: 'End of the ideal light range' },
+      directOk: { type: 'boolean', description: 'Fine with direct sun indoors' },
+      tips: {
+        type: 'array',
+        maxItems: 3,
+        items: { type: 'string' },
+        description: 'Up to 3 short light and placement tips, each under 15 words, in the requested language, plain words, no semicolons',
+      },
+    },
+    required: ['notPlant'],
+  },
+};
+
+const json = (body, status = 200) =>
+  new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
+
+const today = () => new Date().toISOString().slice(0, 10);
+
+async function bump(env, key, limit) {
+  if (!env.LIMITS) return true;
+  const n = Number(await env.LIMITS.get(key)) || 0;
+  if (n >= limit) return false;
+  await env.LIMITS.put(key, String(n + 1), { expirationTtl: 60 * 60 * 48 });
+  return true;
+}
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    if (req.method === 'GET') return new Response('Plant Light AI is running.');
+    if (req.method !== 'POST' || url.pathname !== '/identify') return json({ error: 'not_found' }, 404);
+    if (req.headers.get('x-app') !== 'plantlight') return json({ error: 'forbidden' }, 403);
+    if (!env.ANTHROPIC_API_KEY) return json({ error: 'not_ready' }, 503);
+
+    let body;
+    try {
+      body = await req.json();
+    } catch {
+      return json({ error: 'bad_request' }, 400);
+    }
+    const image = typeof body.image === 'string' ? body.image : '';
+    const install = typeof body.install === 'string' ? body.install.slice(0, 64) : '';
+    if (!image || image.length > 2_500_000 || !install) return json({ error: 'bad_request' }, 400);
+    const language = body.lang === 'fr' ? 'French' : 'English';
+    const ids = Array.isArray(body.ids) ? body.ids.filter((x) => typeof x === 'string').slice(0, 200).map((x) => x.slice(0, 60)) : [];
+
+    const day = today();
+    if (!(await bump(env, `total:${day}`, Number(env.TOTAL_PER_DAY) || 2000))) return json({ error: 'busy' }, 429);
+    if (!(await bump(env, `i:${install}:${day}`, Number(env.PER_INSTALL_PER_DAY) || 25))) return json({ error: 'busy' }, 429);
+
+    const prompt = [
+      'Identify the houseplant in this photo for a plant light meter app.',
+      `Light levels: ${LEVELS}.`,
+      'Give the light it needs indoors as levels min, from and to (0 to 4), and whether direct sun is fine.',
+      `Write name and tips in ${language}.`,
+      ids.length ? `Catalog (id: name). Use the matching id as catalogId, or null:\n${ids.join('\n')}` : '',
+      'If it is not a plant, or you cannot tell, set notPlant to true.',
+    ]
+      .filter(Boolean)
+      .join('\n');
+
+    let r;
+    try {
+      r = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: {
+          'content-type': 'application/json',
+          'x-api-key': env.ANTHROPIC_API_KEY,
+          'anthropic-version': '2023-06-01',
+        },
+        body: JSON.stringify({
+          model: env.MODEL || 'claude-sonnet-5-5',
+          max_tokens: 600,
+          tools: [TOOL],
+          tool_choice: { type: 'tool', name: 'report_plant' },
+          messages: [
+            {
+              role: 'user',
+              content: [
+                { type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data: image } },
+                { type: 'text', text: prompt },
+              ],
+            },
+          ],
+        }),
+      });
+    } catch {
+      return json({ error: 'ai_unreachable' }, 502);
+    }
+    if (r.status === 429 || r.status === 529) return json({ error: 'ai_busy' }, 503);
+    if (!r.ok) return json({ error: 'ai_error' }, 502);
+
+    const out = await r.json();
+    const use = (out.content || []).find((c) => c.type === 'tool_use');
+    const p = use && use.input;
+    if (!p) return json({ error: 'ai_error' }, 502);
+    if (p.notPlant || !p.name) return json({ notPlant: true });
+
+    return json({
+      plant: {
+        name: p.name,
+        sci: p.sci || '',
+        confidence: p.confidence || 'medium',
+        catalogId: p.catalogId || null,
+        needs: { min: p.min, from: p.from, to: p.to, directOk: !!p.directOk },
+        tips: Array.isArray(p.tips) ? p.tips.slice(0, 3) : [],
+      },
+    });
+  },
+};
