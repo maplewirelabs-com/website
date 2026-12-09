@@ -115,6 +115,8 @@ p{margin:0 0 1em}
 .loader .ln{font-family:var(--sans);font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
 .loader .pct{font-family:var(--serif);font-size:1.6rem;color:var(--ivory);font-variant-numeric:tabular-nums}
 html:not(.js) .loader,.loader.gone{display:none}
+.loader.exit{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.86,0,.07,1)}
+.loader{clip-path:inset(0 0 0 0)}
 
 /* header */
 .site-header{position:fixed;left:0;right:0;top:0;z-index:80;transition:background .5s,backdrop-filter .5s,transform .5s var(--ease),border-color .5s;border-bottom:1px solid transparent}
@@ -2170,7 +2172,7 @@ const t0=performance.now();
 function finish(){
   if(done)return;done=true;
   try{sessionStorage.setItem('therien-d-seen','1')}catch(e){}
-  if(FX&&!seen){G.to(loader,{clipPath:'inset(0 0 100% 0)',duration:1.1,ease:'expo.inOut',onComplete:()=>loader.classList.add('gone')})}else loader.classList.add('gone');
+  if(FX&&!seen){loader.classList.add('exit');setTimeout(()=>loader.classList.add('gone'),1200)}else loader.classList.add('gone');
   document.documentElement.classList.add('ready');
 }
 function tickLoader(){
@@ -2178,13 +2180,13 @@ function tickLoader(){
   pct.textContent=Math.round(shown*100);
   enso.style.strokeDashoffset=420*(1-shown);
   const el=performance.now()-t0;
-  if((shown>.985&&el>1100)||el>4500){pct.textContent='100';enso.style.strokeDashoffset=0;setTimeout(finish,200);return}
+  if((shown>.985&&el>1100)||el>3500){pct.textContent='100';enso.style.strokeDashoffset=0;setTimeout(finish,200);return}
   requestAnimationFrame(tickLoader);
 }
 $$('.rv').forEach(el=>{if(!el.closest('.page'))io.observe(el)});
 route();
 initHero(p=>{target=Math.max(target,p)});
-if(seen||RM||!isHome){target=1;finish()}else{if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{});requestAnimationFrame(tickLoader)}
+if(seen||RM||!isHome){target=1;finish()}else{requestAnimationFrame(tickLoader);setTimeout(()=>{if(!done){pct.textContent='100';finish()}},4200)}
 }
 </script>
 </body>
