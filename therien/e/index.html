@@ -39,7 +39,7 @@
   --kanji:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;
   --r:6px; --ease:cubic-bezier(.2,.75,.15,1);
   --belt:linear-gradient(90deg,#f6f1e7 0 14.28%,#e6c23a 14.28% 28.56%,#e07c22 28.56% 42.84%,#3a9a55 42.84% 57.12%,#3463c2 57.12% 71.4%,#7a4a26 71.4% 85.68%,#1c1915 85.68% 100%);
-  --paper-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32  0 0 0 0 .26  0 0 0 0 .19  .22 0 0 0 -.07'/%3E%3C/filter%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .22' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .32  0 0 0 0 .22  .3 0 0 0 -.12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23a)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23b)'/%3E%3C/svg%3E");
+  --paper-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32  0 0 0 0 .26  0 0 0 0 .19  .22 0 0 0 -.07'/%3E%3C/filter%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.025 .35' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .32  0 0 0 0 .22  .2 0 0 0 -.08'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23a)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23b)'/%3E%3C/svg%3E");
   --rough:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500' preserveAspectRatio='none'%3E%3Cfilter id='r' x='-5%25' y='-5%25' width='110%25' height='110%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.04' numOctaves='3' seed='3'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='10'/%3E%3C/filter%3E%3Crect x='7' y='7' width='386' height='486' filter='url(%23r)'/%3E%3C/svg%3E");
   --brush:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 24' preserveAspectRatio='none'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .6' numOctaves='2' seed='2'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='5'/%3E%3C/filter%3E%3Cpath filter='url(%23f)' fill='%23c2311f' fill-opacity='.24' d='M4 15C60 7 150 6 296 9L292 15C200 17 110 19 8 20Z'/%3E%3C/svg%3E");
   --speck:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='s'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -10 0 0 0 7.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23s)'/%3E%3C/svg%3E");
@@ -226,10 +226,10 @@ html:not(.js) .loader,.loader.gone{display:none}
 
 /* title */
 .pn-title{width:100vw}
-.pn-title .pn-in{width:min(1320px,100% - 56px);margin:0 auto;display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+.pn-title .pn-in{width:min(1320px,100% - 56px);margin:0 auto;display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
 .t-kick{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:28px}
 .t-kick i{width:6px;height:6px;background:var(--seal);transform:rotate(45deg);display:inline-block}
-.t-h{font-size:clamp(3.6rem,8.2vw,9.6rem);line-height:.98;letter-spacing:-.03em;margin:0 0 28px}
+.t-h{font-size:clamp(3.4rem,min(6.6vw,12.6vh),9rem);line-height:.98;letter-spacing:-.03em;margin:0 0 28px}
 .t-h .ln{display:block;overflow:hidden;padding:.04em 0 .1em;margin:-.04em 0 -.1em}
 .t-h .ln>span{display:inline-block}
 .js .t-h .ln>span{transform:translateY(105%)}
@@ -238,7 +238,7 @@ html:not(.js) .loader,.loader.gone{display:none}
 .t-sub{font-size:1.2rem;color:var(--ink-2);max-width:540px;margin:0 0 30px}
 .js .t-fade{opacity:0;transform:translateY(14px)}
 .ready .t-fade{opacity:1;transform:none;transition:opacity 1.2s .4s,transform 1.2s .4s var(--ease)}
-.t-art{position:relative;justify-self:center;width:min(66vh,560px);aspect-ratio:1}
+.t-art{position:relative;justify-self:center;width:min(62vh,540px,100%);aspect-ratio:1}
 .t-art svg{position:absolute;inset:-4%;width:108%;height:108%;overflow:visible}
 .t-art .enso-p{stroke-dasharray:1;stroke-dashoffset:1}
 .ready .t-art .enso-p{animation:draw 1.8s cubic-bezier(.6,.05,.3,1) .2s forwards}
@@ -249,7 +249,7 @@ html:not(.js) .loader,.loader.gone{display:none}
 .t-art .hanko{position:absolute;right:4%;bottom:6%;width:84px;height:84px;font-size:2.7rem}
 .js .t-art .hanko{opacity:0}
 .ready .t-art .hanko{animation:stamp .5s cubic-bezier(.3,1.6,.5,1) 1.7s both}
-.t-cue{position:absolute;left:max(28px,calc((100vw - 1320px)/2));bottom:74px;display:flex;align-items:center;gap:14px;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.t-cue{position:absolute;left:max(28px,calc((100vw - 1320px)/2));bottom:88px;display:flex;align-items:center;gap:14px;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
 .t-cue i{position:relative;width:90px;height:8px;background:var(--brush) no-repeat 0 50%/100% 100%;overflow:hidden}
 .t-cue i::after{content:"";position:absolute;inset:0;background:var(--paper);animation:cue 2.4s var(--ease) infinite}
 @keyframes cue{0%{transform:translateX(0)}60%,100%{transform:translateX(105%)}}
@@ -318,12 +318,15 @@ html:not(.js) .loader,.loader.gone{display:none}
 
 /* the scroll rod: where you are on the scroll */
 .rod{display:none}
-.hx .rod{display:flex;position:absolute;left:max(28px,calc((100vw - 1320px)/2));right:max(28px,calc((100vw - 1320px)/2));bottom:30px;align-items:center;gap:0;z-index:3}
-.rod .bar{position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line-2)}
-.rod .fill{position:absolute;left:0;top:50%;height:2px;margin-top:-.5px;width:100%;background:var(--ink);transform-origin:0 50%;transform:scaleX(0)}
-.rod button{position:absolute;top:50%;transform:translate(-50%,-50%);background:var(--paper);border:0;font:inherit;font-size:.74rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding:6px 12px;cursor:pointer;white-space:nowrap;transition:color .3s}
+.hx .rod{display:flex;position:absolute;left:max(28px,calc((100vw - 1320px)/2));right:max(28px,calc((100vw - 1320px)/2));bottom:44px;align-items:center;gap:0;z-index:3}
+.rod .bar{position:absolute;left:0;right:0;top:calc(50% + 15px);height:1px;background:var(--line-2)}
+.rod .fill{position:absolute;left:0;top:calc(50% + 15px);height:2px;margin-top:-.5px;width:100%;background:var(--ink);transform-origin:0 50%;transform:scaleX(0)}
+.rod button{position:absolute;top:50%;transform:translate(-50%,-50%);background:none;border:0;font:inherit;font-size:.74rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding:6px 12px;cursor:pointer;white-space:nowrap;transition:color .3s}
 .rod button:first-of-type{transform:translate(0,-50%);padding-left:0}
 .rod button.on,.rod button:hover{color:var(--seal)}
+.rod button::after{content:"";position:absolute;left:50%;top:calc(50% + 11px);width:1px;height:8px;background:var(--line-2)}
+.rod button:first-of-type::after{left:0}
+.rod button.on::after{background:var(--seal)}
 
 /* vertical fallback (phones, tablets, short screens) */
 html:not(.hx) .pn{padding:70px 0}
@@ -387,7 +390,7 @@ html:not(.hx) .pn-mf,html:not(.hx) .pn-val,html:not(.hx) .pn-reel,html:not(.hx) 
 </style>
 
 <div class="loader" aria-hidden="true">
-  <svg viewBox="0 0 600 600"><g filter="url(#brushf)"><path class="enso-p" pathLength="1" stroke-width="30" d="M450.1 107.9L437.7 98.2L424.7 89.3L411.1 81.3L397.0 74.3L382.3 68.2L367.3 63.2L351.9 59.3L336.3 56.5L320.6 54.8L304.8 54.2L289.0 54.8L273.3 56.4L257.7 59.2L242.5 63.1L227.6 68.1L213.1 74.0L199.2 80.9L185.8 88.7L173.0 97.4L160.8 106.9L149.4 117.1L138.7 127.9L128.7 139.4L119.6 151.4L111.2 163.9L103.6 176.9L96.9 190.2L91.0 203.8L85.9 217.7L81.7 231.9L78.2 246.2L75.6 260.6L73.9 275.2L73.0 289.8L72.9 304.4L73.7 319.0L75.3 333.5L77.7 348.0L81.1 362.2L85.2 376.3L90.3 390.1L96.2 403.6L102.9 416.7L110.5 429.3L118.8 441.5L128.0 453.2L137.9 464.2L148.6 474.6L159.9 484.2L171.9 493.1L184.5 501.2L197.6 508.4L211.1 514.6L225.1 520.0L239.4 524.4L254.0 527.8L268.7 530.3L283.6 531.7L298.6 532.2L313.5 531.6L328.3 530.1L343.1 527.6L357.6 524.2L371.8 519.9L385.8 514.7L399.4 508.7L412.6 501.8L425.3 494.1L437.6 485.7L449.3 476.5L460.5 466.7L471.0 456.2L480.9 445.0L490.1 433.2L498.6 420.9L506.4 408.1L513.3 394.8L519.4 381.0L524.7 366.9L529.0 352.4L532.4 337.6L534.8 322.7L536.2 307.5L536.6 292.3L536.0 277.0L534.3 261.9L531.6 246.8L527.8 232.0L523.0 217.4L517.2 203.3"/><path class="enso-p" pathLength="1" stroke-width="8" opacity=".5" d="M419.9 108.1L408.6 101.3L397.0 95.2L384.9 89.8L372.6 85.2L359.9 81.4L347.1 78.4L334.1 76.2L321.0 74.9L307.9 74.4L294.8 74.7L281.7 75.9L268.8 77.9L256.0 80.7L243.5 84.3L231.3 88.6L219.4 93.7L207.9 99.5L196.8 105.9L186.2 113.0L176.0 120.7L166.3 128.9L157.1 137.6L148.5 146.7L140.4 156.3L132.9 166.3L125.9 176.6L119.5 187.2L113.7 198.1L108.4 209.3L103.7 220.7L99.6 232.3L96.1 244.1L93.2 256.0L90.9 268.1L89.2 280.3L88.2 292.6L87.7 304.9L88.0 317.3L88.8 329.7L90.4 342.0L92.6 354.3L95.6 366.4L99.2 378.4L103.5 390.2L108.6 401.8L114.3 413.0L120.7 424.0L127.8 434.5L135.6 444.6L144.0 454.2L153.0 463.3L162.5 471.8L172.6 479.7L183.2 487.0L194.2 493.5L205.6 499.4L217.4 504.5L229.4 508.9L241.7 512.5L254.2 515.4L266.8 517.5L279.6 518.8L292.3 519.4L305.1 519.2L317.8 518.3L330.4 516.6L342.9 514.3L355.3 511.2L367.4 507.4L379.3 503.0L390.9 497.9L402.2 492.2L413.2 485.9L423.8 479.0L434.0 471.5L443.8 463.5L453.1 454.9L461.9 445.8L470.2 436.2L477.9 426.1L485.1 415.6L491.6 404.7L497.4 393.5L502.6 381.8L507.0 369.9L510.7 357.8L513.7 345.4L515.8 332.9L517.2 320.3L517.8 307.6"/></g><foreignObject x="230" y="230" width="140" height="140"><div xmlns="http://www.w3.org/1999/xhtml" class="hanko" style="width:140px;height:140px;font-size:4.6rem">道</div></foreignObject></svg>
+  <svg viewBox="0 0 600 600"><g filter="url(#brushf)"><path class="enso-p" pathLength="1" stroke-width="30" d="M450.1 107.9L437.7 98.2L424.7 89.3L411.1 81.3L397.0 74.3L382.3 68.2L367.3 63.2L351.9 59.3L336.3 56.5L320.6 54.8L304.8 54.2L289.0 54.8L273.3 56.4L257.7 59.2L242.5 63.1L227.6 68.1L213.1 74.0L199.2 80.9L185.8 88.7L173.0 97.4L160.8 106.9L149.4 117.1L138.7 127.9L128.7 139.4L119.6 151.4L111.2 163.9L103.6 176.9L96.9 190.2L91.0 203.8L85.9 217.7L81.7 231.9L78.2 246.2L75.6 260.6L73.9 275.2L73.0 289.8L72.9 304.4L73.7 319.0L75.3 333.5L77.7 348.0L81.1 362.2L85.2 376.3L90.3 390.1L96.2 403.6L102.9 416.7L110.5 429.3L118.8 441.5L128.0 453.2L137.9 464.2L148.6 474.6L159.9 484.2L171.9 493.1L184.5 501.2L197.6 508.4L211.1 514.6L225.1 520.0L239.4 524.4L254.0 527.8L268.7 530.3L283.6 531.7L298.6 532.2L313.5 531.6L328.3 530.1L343.1 527.6L357.6 524.2L371.8 519.9L385.8 514.7L399.4 508.7L412.6 501.8L425.3 494.1L437.6 485.7L449.3 476.5L460.5 466.7L471.0 456.2L480.9 445.0L490.1 433.2L498.6 420.9L506.4 408.1L513.3 394.8L519.4 381.0L524.7 366.9L529.0 352.4L532.4 337.6L534.8 322.7L536.2 307.5L536.6 292.3L536.0 277.0L534.3 261.9L531.6 246.8L527.8 232.0L523.0 217.4L517.2 203.3"/><path class="enso-p" pathLength="1" stroke-width="8" opacity=".5" d="M419.9 108.1L408.6 101.3L397.0 95.2L384.9 89.8L372.6 85.2L359.9 81.4L347.1 78.4L334.1 76.2L321.0 74.9L307.9 74.4L294.8 74.7L281.7 75.9L268.8 77.9L256.0 80.7L243.5 84.3L231.3 88.6L219.4 93.7L207.9 99.5L196.8 105.9L186.2 113.0L176.0 120.7L166.3 128.9L157.1 137.6L148.5 146.7L140.4 156.3L132.9 166.3L125.9 176.6L119.5 187.2L113.7 198.1L108.4 209.3L103.7 220.7L99.6 232.3L96.1 244.1L93.2 256.0L90.9 268.1L89.2 280.3L88.2 292.6L87.7 304.9L88.0 317.3L88.8 329.7L90.4 342.0L92.6 354.3L95.6 366.4L99.2 378.4L103.5 390.2L108.6 401.8L114.3 413.0L120.7 424.0L127.8 434.5L135.6 444.6L144.0 454.2L153.0 463.3L162.5 471.8L172.6 479.7L183.2 487.0L194.2 493.5L205.6 499.4L217.4 504.5L229.4 508.9L241.7 512.5L254.2 515.4L266.8 517.5L279.6 518.8L292.3 519.4L305.1 519.2L317.8 518.3L330.4 516.6L342.9 514.3L355.3 511.2L367.4 507.4L379.3 503.0L390.9 497.9L402.2 492.2L413.2 485.9L423.8 479.0L434.0 471.5L443.8 463.5L453.1 454.9L461.9 445.8L470.2 436.2L477.9 426.1L485.1 415.6L491.6 404.7L497.4 393.5L502.6 381.8L507.0 369.9L510.7 357.8L513.7 345.4L515.8 332.9L517.2 320.3L517.8 307.6"/></g><foreignObject x="205" y="205" width="190" height="190"><div xmlns="http://www.w3.org/1999/xhtml" class="hanko" style="width:190px;height:190px;font-size:6.4rem">道</div></foreignObject></svg>
   <div class="ln">Therien · North Dundas</div>
 </div>
 <div class="progress" aria-hidden="true"></div>
