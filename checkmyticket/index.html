@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Check My Ticket: Powerball and Mega Millions Ticket Scanner for iPhone</title>
-<meta name="description" content="Check your Powerball or Mega Millions ticket in seconds. Snap a photo and Check My Ticket compares every line with the official winning numbers. Free on iPhone.">
+<title>Check My Ticket: Lottery Ticket Scanner for iPhone (Powerball, Mega Millions and more)</title>
+<meta name="description" content="Check your Powerball, Mega Millions, Millionaire for Life, Lotto America or state lottery ticket in seconds. Snap a photo and Check My Ticket compares every line with the official winning numbers. Free on iPhone.">
 <link rel="canonical" href="https://maplewirelabs.com/checkmyticket/">
 <meta name="apple-itunes-app" content="app-id=6830013930">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Maplewire Labs">
 <meta property="og:title" content="Check My Ticket: Scan your ticket. See if you won.">
-<meta property="og:description" content="Powerball and Mega Millions ticket checker for iPhone. Official results in seconds. 5 free scans every month.">
+<meta property="og:description" content="Lottery ticket checker for iPhone: Powerball, Mega Millions, Millionaire for Life, Lotto America and state games. Official results in seconds. 5 free scans every month.">
 <meta property="og:url" content="https://maplewirelabs.com/checkmyticket/">
 <meta property="og:image" content="https://maplewirelabs.com/img/checkmyticket/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://maplewirelabs.com/img/checkmyticket/og.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MobileApplication","name":"Check My Ticket: Lottery","operatingSystem":"iOS","applicationCategory":"UtilitiesApplication","description":"Scan your Powerball or Mega Millions ticket and see if you won, checked against the official winning numbers.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://apps.apple.com/app/id6830013930","publisher":{"@type":"Organization","name":"Maplewire Labs","url":"https://maplewirelabs.com/"}}
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Check My Ticket: Lottery","operatingSystem":"iOS","applicationCategory":"UtilitiesApplication","description":"Scan your Powerball, Mega Millions, Millionaire for Life, Lotto America or state lottery ticket and see if you won, checked against the official winning numbers.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://apps.apple.com/app/id6830013930","publisher":{"@type":"Organization","name":"Maplewire Labs","url":"https://maplewirelabs.com/"}}
 </script>
 <style>
 :root{
@@ -49,7 +49,8 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 .top nav a{color:#DCE6FF;text-decoration:none;font:600 15px var(--display);margin-left:18px}
 .top nav a:hover{color:#fff}
 .hero .wrap.main{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-block:40px 0}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.plus{margin:0 0 22px;font:700 17px var(--display);color:#FFD43B}
 .chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.25);padding:6px 14px 6px 6px;border-radius:999px;font:700 16px var(--display)}
 .ball{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:800 11px var(--display)}
 h1{font:800 clamp(38px,6.4vw,66px)/1.04 var(--display);letter-spacing:-.025em;margin:0}
@@ -109,9 +110,12 @@ footer .wrap{padding-block:22px 40px;display:flex;flex-wrap:wrap;gap:14px;justif
       <div class="chips">
         <span class="chip"><span class="ball" style="background:#E02424">PB</span>Powerball</span>
         <span class="chip"><span class="ball" style="background:#E3A008;color:#412402">MB</span>Mega Millions</span>
+        <span class="chip"><span class="ball" style="background:#7C3AED">ML</span>Millionaire for Life</span>
+        <span class="chip"><span class="ball" style="background:#1E3A8A;box-shadow:0 0 0 1.5px rgba(255,255,255,.6)">LA</span>Lotto America</span>
       </div>
+      <p class="plus">+ state games in California, Texas and Pennsylvania</p>
       <h1>Scan your ticket.<br><span>See if you won.</span></h1>
-      <p class="lead">Snap a photo of your Powerball or Mega Millions ticket. Check My Ticket checks every line against the official winning numbers in seconds.</p>
+      <p class="lead">Snap a photo of your lottery ticket. Check My Ticket checks every line against the official winning numbers in seconds.</p>
       <a class="btn" href="https://apps.apple.com/app/id6830013930">Get it free on the App Store</a>
       <p class="note">For iPhone. 5 free scans every month. Tickets from any state.</p>
     </div>
@@ -126,7 +130,7 @@ footer .wrap{padding-block:22px 40px;display:flex;flex-wrap:wrap;gap:14px;justif
   <p class="sub">No typing, no squinting at tiny numbers.</p>
   <ol class="steps">
     <li><b>Snap your ticket</b><span>Point your camera at the ticket. Several tickets in a row work too.</span></li>
-    <li><b>Check the numbers</b><span>The app reads every line, the draw date and Power Play. Fix anything in a tap.</span></li>
+    <li><b>Check the numbers</b><span>The app reads every line, the draw date and add-ons like Power Play. Fix anything in a tap.</span></li>
     <li><b>See if you won</b><span>Matched numbers light up and you see what each line won.</span></li>
   </ol>
   <div class="shots" aria-label="App screenshots">
@@ -141,7 +145,7 @@ footer .wrap{padding-block:22px 40px;display:flex;flex-wrap:wrap;gap:14px;justif
   <h2>Why people use it</h2>
   <div class="feat">
     <div><b>Official results, fast</b><span>Results usually show minutes after the draw.</span></div>
-    <div><b>Every line, every draw</b><span>Multi-line tickets, multi-draw tickets and Power Play.</span></div>
+    <div><b>Every line, every draw</b><span>Multi-line tickets, multi-draw tickets, Power Play, All Star Bonus and Extra!</span></div>
     <div><b>Know your prize</b><span>See what each line won and how long you have to claim it in your state.</span></div>
     <div><b>Private</b><span>No account. Your tickets and history stay on your iPhone.</span></div>
   </div>
@@ -166,7 +170,8 @@ footer .wrap{padding-block:22px 40px;display:flex;flex-wrap:wrap;gap:14px;justif
   <div style="margin-top:14px">
     <details><summary>Does scanning need the internet?</summary><p>Yes. Ticket photos are read online and not kept. Your tickets and history stay on your iPhone.</p></details>
     <details><summary>The app couldn't read my ticket</summary><p>Scan one ticket at a time, flat, close up and in good light, with the whole ticket in view down to the draw date. You can also tap Type the numbers.</p></details>
-    <details><summary>Can it check scratch-offs or other games?</summary><p>Not yet. This version checks only Powerball and Mega Millions tickets.</p></details>
+    <details><summary>Which games can it check?</summary><p>Powerball, Mega Millions, Millionaire for Life and Lotto America from any state. Plus California SuperLotto Plus and Fantasy 5, Lotto Texas, Texas Cash Five, Texas Two Step, Pennsylvania Cash 5 and Treasure Hunt. More states are coming.</p></details>
+    <details><summary>Can it check scratch-offs?</summary><p>No. Scratch-offs show their prize on the ticket itself. Check My Ticket checks draw game tickets.</p></details>
     <details><summary>How do I cancel Premium?</summary><p>Open Settings › your name › Subscriptions on your iPhone. Restore purchases and Redeem code are in More › About.</p></details>
     <details><summary>Is this an official lottery app?</summary><p>No. Check My Ticket is an independent app. It isn't affiliated with any lottery and doesn't sell tickets. Always confirm a winning ticket with an official lottery retailer.</p></details>
   </div>
